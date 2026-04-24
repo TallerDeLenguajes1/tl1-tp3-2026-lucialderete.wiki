@@ -1,5 +1,5 @@
 Welcome to the tl1-tp3-2026-lucialderete wiki!
-**## que es una wiki?**
+**## que es una wiki?
 una wiki es un sistema que permite crear y editar paginas web de forma sencilla, de manera colaborativa
 se utiliza para organizar información en distintas paginas conectadas entre si
 
